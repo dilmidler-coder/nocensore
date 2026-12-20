@@ -151,6 +151,50 @@
     {
       "id": "112930813",
       "url": "https://raw.githubusercontent.com/dilmidler-coder/nocensore/main/Basic%20Boy/112930813.mp3"
+    },
+    {
+      "id": "73151879",
+      "url": "https://raw.githubusercontent.com/dilmidler-coder/nocensore/main/i61/73151879.mp3"
+    },
+    {
+      "id": "628580164990528",
+      "url": "https://raw.githubusercontent.com/dilmidler-coder/nocensore/main/i61/628580164990528.mp3",
+      "synthetic": true,
+      "title": "DARK SOULS",
+      "artists": "i61&Pussy Riot&SLIMEMOLD",
+      "durationMs": 150746
+    },
+    {
+      "id": "73873273",
+      "url": "https://raw.githubusercontent.com/dilmidler-coder/nocensore/main/i61/73873273.mp3"
+    },
+    {
+      "id": "73873275",
+      "url": "https://raw.githubusercontent.com/dilmidler-coder/nocensore/main/i61/73873275.mp3"
+    },
+    {
+      "id": "645599230302166",
+      "url": "https://raw.githubusercontent.com/dilmidler-coder/nocensore/main/i61/645599230302166.mp3",
+      "synthetic": true,
+      "title": "ANGELWAVE",
+      "artists": "i61",
+      "durationMs": 139148
+    },
+    {
+      "id": "824257985459402",
+      "url": "https://raw.githubusercontent.com/dilmidler-coder/nocensore/main/i61/824257985459402.mp3",
+      "synthetic": true,
+      "title": "XM (Interlude)",
+      "artists": "i61",
+      "durationMs": 103883
+    },
+    {
+      "id": "777751376173904",
+      "url": "https://raw.githubusercontent.com/dilmidler-coder/nocensore/main/i61/777751376173904.mp3",
+      "synthetic": true,
+      "title": "Крылья",
+      "artists": "i61&БАТТЕРС",
+      "durationMs": 174204
     }
   ]
 }
